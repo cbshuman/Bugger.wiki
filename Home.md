@@ -1,4 +1,5 @@
-Welcome to Bugger!
+# Welcome to Bugger!
+
 
 Bugger is an open-source bug-tracking program currently under development. It's an effort to create a modern web-based bug tracking solution that is easy to use and manage. Bugger is currently in it's infancy and is not recommended for active projects.
 
