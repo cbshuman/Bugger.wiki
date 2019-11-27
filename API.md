@@ -5,19 +5,21 @@ Page is meant to document the Bugger API. Please note that this is still being f
 ## GET
 ### /users/login
 Body: Username; Password
+<br>Headers: None
+<br>Returns: `{ "alias" : <alias>, "email" : <email>, "firstName" : <first name>, lastName: <last name>, "permissions" : [<permissions>], "username" : <username>} `
 
 Logs in a user, returns a cookie as a json string
 
 ### /users/userprofile/#ID
 
 ### /users/allusers/
-
-### /users
+Returns all users as a json string
 
 ## POST
 ## /users/
 
-##PUT
+## PUT
+
 ### /users/update/
 Body: User data
 
