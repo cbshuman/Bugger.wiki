@@ -4,19 +4,26 @@ Page is meant to document the Bugger API. Please note that this is still being f
 
 ## GET
 ### /users/login
-Body: Username; Password
+Body: {"username" : <username> ; "password" : <password>}
 <br>Headers: None
 <br>Returns: `{ "alias" : <alias>, "email" : <email>, "firstName" : <first name>, lastName: <last name>, "permissions" : [<permissions>], "username" : <username>} `
 
-Logs in a user, returns a cookie as a json string
+Logs in a user, returns a cookie as a JSON string
 
 ### /users/userprofile/#ID
 
 ### /users/allusers/
-Returns all users as a json string
+Returns all users as a JSON string
 
 ## POST
 ## /users/
+
+## /projects/
+Body: none
+<br>Headers: Authentication Cookie - 'BuggerCookie : <CookieID>:<UserID>'
+<br>Returns: `{[<projects>]} `
+
+Gets the currently logged in user's projects in a JSON formatted list.
 
 ## PUT
 
